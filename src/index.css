@@ -43,15 +43,6 @@ a { color: inherit; text-decoration: none; }
 h1, h2, h3, p { margin: 0; }
 h1, h2 { text-wrap: balance; }
 
-.promo {
-  background: var(--gold);
-  color: var(--ink);
-  text-align: center;
-  font-size: 0.86rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  padding: 10px 16px;
-}
 .nav {
   position: sticky;
   top: 0;
@@ -293,7 +284,9 @@ textarea { resize: vertical; }
 }
 .car-photo { position: relative; aspect-ratio: 16 / 10; background: #22261c; }
 .car-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center center; transition: transform 0.4s ease; }
-.car-photo img[src*='corolla-2025'] { object-position: center 68%; }
+.car-photo img[data-car='camry'] { object-position: center 62%; }
+.car-photo img[data-car='corolla'] { object-position: center 68%; }
+.car-photo img[data-car='rangerover16'] { object-position: center 62%; }
 .car:hover img { transform: scale(1.04); }
 .car-photo span {
   position: absolute;
@@ -488,7 +481,6 @@ textarea { resize: vertical; }
   .stats { grid-template-columns: 1fr 1fr; }
   h1 { font-size: 3.2rem; }
   .hero-inner, .section, .brands, .footer, .band { width: min(1180px, calc(100% - 28px)); }
-  .promo { font-size: 0.78rem; }
   .logo-img { height: 36px; }
 }
 @media (prefers-reduced-motion: reduce) {

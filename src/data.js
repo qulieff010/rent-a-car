@@ -1,3 +1,5 @@
+import camry2027 from './assets/camry-2027.jpg'
+
 export const locations = [
   'Bakı Hava Limanı',
   'Bakı, şəhər mərkəzi',
@@ -11,6 +13,46 @@ export const locations = [
 export const categories = ['Hamısı', 'Ekonom', 'Sedan', 'SUV', 'Premium', 'Elektrik']
 
 export const cars = [
+  {
+    id: 'camry',
+    name: 'Toyota Camry',
+    year: 2027,
+    category: 'Sedan',
+    price: 68,
+    deposit: 280,
+    seats: 5,
+    gear: 'Avtomat',
+    fuel: 'Benzin',
+    available: 2,
+    image: camry2027,
+  },
+  {
+    id: 'rangerover16',
+    name: 'Range Rover',
+    year: 2016,
+    category: 'Premium',
+    price: 195,
+    deposit: 600,
+    seats: 5,
+    gear: 'Avtomat',
+    fuel: 'Benzin',
+    available: 1,
+    image: '/range-rover-2016.jpg',
+  },
+  {
+    id: 'changan-q07',
+    name: 'Changan Q07',
+    year: 2025,
+    category: 'SUV',
+    price: 88,
+    deposit: 350,
+    seats: 5,
+    gear: 'Avtomat',
+    fuel: 'Benzin',
+    available: 2,
+    image:
+      'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=80',
+  },
   {
     id: 'corolla',
     name: 'Toyota Corolla',

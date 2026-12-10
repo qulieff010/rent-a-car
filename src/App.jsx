@@ -115,8 +115,6 @@ function App() {
 
   return (
     <>
-      <div className="promo">3+ gün icarədə 5%, həftəlik sifarişdə 15% endirim.</div>
-
       <header className="nav">
         <a className="logo" href="#ust">
           <img className="logo-img" src="/logo.png" width={168} height={112} alt="Quliyev Rent a Car" />
@@ -160,10 +158,7 @@ function App() {
           <div className="hero-bg" aria-hidden="true" />
           <div className="hero-inner">
             <div className="hero-copy">
-              <p className="eyebrow">Bakı · Quliyev Rent</p>
-              <h1>
-                İcarə. <em>Yola çıx.</em>
-              </h1>
+              <p className="eyebrow">Bakı · {cars.length} maşın</p>
               <p className="lede">Sığorta daxil, şəffaf qiymət, hava limanında təhvil.</p>
               <div className="hero-actions">
                 <a className="btn btn-gold" href="#park">
@@ -173,7 +168,7 @@ function App() {
               <dl className="stats">
                 <div>
                   <dt>Park</dt>
-                  <dd>48 maşın</dd>
+                  <dd>{cars.length} maşın</dd>
                 </div>
                 <div>
                   <dt>Təhvil</dt>
@@ -237,7 +232,7 @@ function App() {
         </section>
 
         <section className="brands" aria-label="Markalar">
-          {['Toyota', 'Hyundai', 'Volkswagen', 'Kia', 'Tesla', 'BMW', 'Mercedes', 'Range Rover'].map(
+          {['Toyota', 'Changan', 'Range Rover', 'Hyundai', 'Volkswagen', 'Kia', 'Tesla', 'BMW', 'Mercedes'].map(
             (brand) => (
               <span key={brand}>{brand}</span>
             ),
@@ -276,7 +271,7 @@ function App() {
                 return (
                   <article className="car" key={car.id}>
                     <div className="car-photo">
-                      <img src={car.image} alt={car.name} />
+                      <img src={car.image} alt={car.name} data-car={car.id} />
                       <span>{car.category}</span>
                     </div>
                     <div className="car-body">
