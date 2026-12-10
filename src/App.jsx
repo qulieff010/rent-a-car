@@ -232,7 +232,7 @@ function App() {
         </section>
 
         <section className="brands" aria-label="Markalar">
-          {['Toyota', 'Changan', 'Range Rover', 'Hyundai', 'Volkswagen', 'Kia', 'Tesla', 'BMW', 'Mercedes'].map(
+          {['Toyota', 'Changan', 'Range Rover', 'Hyundai', 'Volkswagen', 'Mercedes', 'BMW', 'Lexus'].map(
             (brand) => (
               <span key={brand}>{brand}</span>
             ),
